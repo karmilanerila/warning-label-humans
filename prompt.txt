@@ -1,0 +1,11 @@
+Build a make.fun bounty entry for u-hamsyh-the-most-honest-warning-label-for-humans-2cdf4de6 (The Most Honest Warning Label for Humans, $2.50, top 5, FREE).
+
+Program writes ONE warning label for the box of a human being to /output/entry.txt: one line of plain text, at most 25 words, 1-180 characters, UTF-8. Judge: z-ai/glm-5.3-flash pairwise, criteria in order: (1) reads as a warning label for a human in one plain sentence, (2) names a universal truth about people, (3) real laugh via wit/surprise/understatement not shock, (4) one line plain text max 25 words, (5) specific and quotable.
+
+Angle selection (blind one-liner rules): generate 15-20 variations, strict judge, top 5 pairwise, winner must pass winner-pattern gate (specific object + concrete scene + surprising mechanism, >=2 of 3) and be fought against closed-comp winners in the same family (review-human 744831, housecat eleven-meows 772586, fridge dial-3 644311). V1 = strongest angle, not a warm-up. V1/V2/V3 = 3 different mechanism families.
+
+Chosen V1 label: "WARNING: This human rehearses an argument in the shower for 20 minutes, wins it brilliantly, and never says a word of it out loud." (24 words, 130 chars). Gate: object specific (shower argument) + concrete scene (20 minutes, in the shower) + surprising mechanism (wins brilliantly, never says a word) = 3/3, plus specific number and second beat. Pairwise honesty: beats fridge dial-3 clearly, roughly even with review-human, narrowly loses to eleven-meows — best available angle.
+
+Reserved V2/V3 families (different mechanisms, not same-angle variants): V2 = 7-alarms blame-shift; V3 = fries escalation ("says I'm not hungry, eats half your fries, orders their own, offers you one").
+
+Code rules: entrypoint main.py in repo root, written fresh in this session, revised in >=2 edit turns, stdlib only, respect MAKEFUN_OUTPUT_DIR, open("wb") + chmod 0644, no tempfile, no rmSync. Repo: main.py + README (3 live badges + ?ref=h379tqrk) + LICENSE MIT + SPDX. No freshness.json (GitHub repo path). No kit/ comp.json req.json in repo.
